@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5-10 Year Farm Roadmap</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Future Farm Roadmap</h1>
+            <p class="subtitle">Multi-Generational Viability Engine</p>
+        </header>
+
+        <form id="roadmap-form">
+            <!-- 1. Farmer Profile -->
+            <div class="card">
+                <h2><span>👤</span> Farmer Profile</h2>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="age">Current Age</label>
+                        <input type="number" id="age" min="18" max="100" value="48" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="health">Health Capacity</label>
+                        <select id="health" required>
+                            <option value="High">High (Energetic)</option>
+                            <option value="Medium" selected>Medium (Standard)</option>
+                            <option value="Low">Low (Issues)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="physicalAbility">Physical Labor Ability</label>
+                        <select id="physicalAbility" required>
+                            <option value="Full">Full (Can do heavy work)</option>
+                            <option value="Assisted" selected>Assisted (Need some help)</option>
+                            <option value="Limited">Limited (Cannot lift/spray)</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. Family & Labor -->
+            <div class="card">
+                <h2><span>👨👩👧👦</span> Family & Labor</h2>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="familyMembers">Family Members Helping</label>
+                        <input type="number" id="familyMembers" min="0" value="1" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="childrenStatus">Children Status</label>
+                        <select id="childrenStatus" required>
+                            <option value="Staying">Staying (Will farm)</option>
+                            <option value="Migrating" selected>Migrating (Going to city)</option>
+                            <option value="Absent">Absent (Not involved)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="laborTrend">Labor Availability Trend</label>
+                        <select id="laborTrend" required>
+                            <option value="Increasing">Increasing</option>
+                            <option value="Stable">Stable</option>
+                            <option value="Declining" selected>Declining</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. Current Crop Details -->
+            <div class="card">
+                <h2><span>🌾</span> Current Crop Details</h2>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="cropName">Crop Name</label>
+                        <input type="text" id="cropName" value="Pomegranate" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="laborIntensity">Labor Intensity</label>
+                        <select id="laborIntensity" required>
+                            <option value="Low">Low</option>
+                            <option value="Medium">Medium</option>
+                            <option value="High">High</option>
+                            <option value="Very High">Very High</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="mechanization">Mechanization Level</label>
+                        <select id="mechanization" required>
+                            <option value="Manual">Manual</option>
+                            <option value="Partial">Partial</option>
+                            <option value="High">High</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="seasonLength">Season Length</label>
+                        <select id="seasonLength" required>
+                            <option value="Short">Short</option>
+                            <option value="Medium">Medium</option>
+                            <option value="Long">Long</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <button type="submit" class="btn-primary">Generate Roadmap Analysis</button>
+        </form>
+
+        <!-- OUTPUT SECTION -->
+        <div id="results-section">
+            
+            <div class="card">
+                <h2><span>🧠</span> Roadmap Analysis</h2>
+                <p style="margin-bottom: 1rem; color: #546e7a;">
+                    Based on aging, health capacity, and expected family labor availability, 
+                    the system evaluated the long-term manageability of the current crop.
+                </p>
+
+                <!-- Farmer Snapshot -->
+                <div class="farmer-snapshot">
+                    <div class="snapshot-item">
+                        <span class="snapshot-label">Age:</span>
+                        <span id="snap-age">--</span>
+                    </div>
+                    <div class="snapshot-item">
+                        <span class="snapshot-label">Health:</span>
+                        <span id="snap-health">--</span>
+                    </div>
+                    <div class="snapshot-item">
+                        <span class="snapshot-label">Data Trend:</span>
+                        <span id="snap-trend">--</span>
+                    </div>
+                    <div class="snapshot-item">
+                        <span class="snapshot-label">Current Crop:</span>
+                        <span id="snap-crop">--</span>
+                    </div>
+                </div>
+
+                <!-- Timeline -->
+                <div class="timeline-container">
+                    <!-- Year 0-3 -->
+                    <div id="card-0-3" class="timeline-card">
+                        <div class="timeline-period">Year 0–3</div>
+                        <div id="status-0-3" class="timeline-status">--</div>
+                        <div id="explain-0-3" class="timeline-text">
+                            --
+                        </div>
+                    </div>
+
+                    <!-- Year 3-5 -->
+                    <div id="card-3-5" class="timeline-card">
+                        <div class="timeline-period">Year 3–5</div>
+                        <div id="status-3-5" class="timeline-status">--</div>
+                        <div id="explain-3-5" class="timeline-text">
+                            --
+                        </div>
+                    </div>
+
+                    <!-- Year 5-10 -->
+                    <div id="card-5-10" class="timeline-card">
+                        <div class="timeline-period">Year 5–10</div>
+                        <div id="status-5-10" class="timeline-status">--</div>
+                        <div id="explain-5-10" class="timeline-text">
+                            --
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Verdict -->
+                <div class="verdict-box">
+                    <div class="verdict-title">🚩 Roadmap Verdict</div>
+                    <div id="verdict-status" class="verdict-status">--</div>
+                    <div id="verdict-explanation">
+                        --
+                    </div>
+                </div>
+
+                <!-- Guidance -->
+                <div class="guidance-text">
+                    "If current conditions remain unchanged, continuing <span id="guidance-crop-name">--</span> 
+                    beyond <span id="guidance-year">--</span> years may become physically or operationally difficult."
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="js/engine.js"></script>
+</body>
+</html>
